@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero Hauling & Junk Removal</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin:0;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    background:#fff;
+    color:#0d6efd;
+    padding:12px 24px;
+    margin-top:15px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Hero Hauling & Junk Removal</h1>
+    <p>Phoenix, Arizona's Fast & Reliable Junk Removal Service</p>
+    <a class="btn" href="tel:6028950201">Call Now: (602) 895-0201</a>
+</header>
+
+<section>
+    <h2>About Us</h2>
+    <p>
+        Hero Hauling & Junk Removal proudly serves Phoenix and surrounding
+        areas. We remove unwanted junk, furniture, appliances, yard waste,
+        construction debris, garage clutter, and more.
+    </p>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Furniture Removal</h3>
+            <p>Couches, beds, tables, dressers, and more.</p>
+        </div>
+
+        <div class="card">
+            <h3>Appliance Removal</h3>
+            <p>Washers, dryers, refrigerators, and old appliances.</p>
+        </div>
+
+        <div class="card">
+            <h3>Garage Cleanouts</h3>
+            <p>Clear out clutter and reclaim your space.</p>
+        </div>
+
+        <div class="card">
+            <h3>Yard Waste Removal</h3>
+            <p>Branches, leaves, debris, and landscaping cleanup.</p>
+        </div>
+
+        <div class="card">
+            <h3>Construction Debris</h3>
+            <p>Fast cleanup for remodeling and construction projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Property Cleanouts</h3>
+            <p>Rental, foreclosure, estate, and eviction cleanouts.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Service Area</h2>
+    <p>
+        Phoenix, Glendale, Scottsdale, Mesa, Tempe, Chandler,
+        and surrounding Arizona communities.
+    </p>
+</section>
+
+<section style="text-align:center;">
+    <h2>Get a Free Quote</h2>
+    <p>Call or Text Us Today</p>
+    <a class="btn" href="tel:6028950201">(602) 895-0201</a>
+</section>
+
+<footer>
+    <p>© 2026 Hero Hauling & Junk Removal | Phoenix, Arizona</p>
+</footer>
+
+</body>
+</html>
